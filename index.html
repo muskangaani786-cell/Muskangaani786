@@ -1,0 +1,185 @@
+index.html
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>मुस्कान गाणा | बिराई की शुद्धता का धमाका</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700;900&display=swap');
+        
+        body {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            background-color: #000;
+            color: #fff;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)), url('1000029661.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .glow-text {
+            color: #facc15;
+            text-shadow: 0 0 20px rgba(250, 204, 21, 0.6);
+        }
+
+        .dhamaka-title {
+            font-size: clamp(3rem, 15vw, 10rem);
+            font-weight: 900;
+            line-height: 0.9;
+            color: #facc15;
+            text-shadow: 4px 4px 0px #ef4444;
+            text-transform: uppercase;
+        }
+
+        .note-red {
+            background-color: #ef4444;
+            border: 4px solid #facc15;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+        }
+
+        .video-border {
+            border: 8px solid #facc15;
+            border-radius: 3rem;
+            box-shadow: 0 0 40px rgba(250, 204, 21, 0.4);
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- नेविगेशन -->
+    <nav class="fixed w-full z-50 bg-black/90 border-b-2 border-yellow-400/20 py-4">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i data-lucide="droplet" class="text-orange-600 w-8 h-8"></i>
+                <div>
+                    <span class="text-2xl font-black glow-text block leading-none">मुस्कान गाणा</span>
+                    <span class="text-[10px] font-bold text-red-500 uppercase tracking-widest">बिराई - राजस्थान</span>
+                </div>
+            </div>
+            <a href="tel:6376897891" class="bg-yellow-400 text-black px-4 py-1.5 rounded-lg font-black text-xs uppercase">कॉल करें</a>
+        </div>
+    </nav>
+
+    <!-- हीरो सेक्शन -->
+    <section class="relative h-screen flex items-center justify-center text-center px-4 hero-gradient border-b-8 border-yellow-400">
+        <div class="max-w-5xl z-10">
+            <div class="bg-white text-black px-6 py-1 rounded-full mb-8 font-black text-xs uppercase tracking-widest inline-block">
+                बिराई की सबसे शुद्ध तेल मिल
+            </div>
+            <h1 class="dhamaka-title mb-8">
+                शुद्धता का <br>धमाका
+            </h1>
+            <p class="text-xl md:text-3xl mb-12 text-stone-300 italic font-light">
+                "चिरागदीन और इदरीस की दुकान — जहाँ विश्वास पीसा जाता है।"
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="https://wa.me/916376897891" target="_blank" class="bg-green-600 px-10 py-5 rounded-full text-2xl font-black shadow-2xl flex items-center justify-center gap-3 border-b-4 border-green-800 active:border-b-0 active:translate-y-1">
+                    <i data-lucide="message-circle"></i> व्हाट्सएप आर्डर
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- लाइव घाणी वीडियो -->
+    <section class="py-24 bg-stone-900 px-4">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            <div class="video-border overflow-hidden">
+                <video autoplay muted loop playsinline class="w-full h-full object-cover aspect-[9/16] md:aspect-video">
+                    <source src="1000029681.mp4" type="video/mp4">
+                    आपका ब्राउज़र वीडियो सपोर्ट नहीं करता।
+                </video>
+            </div>
+            <div>
+                <h2 class="text-5xl md:text-7xl font-black glow-text mb-8 uppercase leading-tight">
+                    गुजरात की <br>असली तिल्ली
+                </h2>
+                <p class="text-stone-300 text-xl md:text-2xl mb-10 leading-relaxed font-light">
+                    हम <span class="text-yellow-400 font-black">बिराई</span> में आपकी आँखों के सामने शुद्ध तेल निकालते हैं। 100% मिलावट मुक्त और ताज़ा तेल। ऊपर वीडियो में आप हमारी मशीन देख सकते हैं।
+                </p>
+                <div class="flex items-center gap-6 p-6 bg-black/40 rounded-3xl border border-yellow-400/20">
+                    <i data-lucide="award" class="w-12 h-12 text-yellow-400"></i>
+                    <span class="text-xl font-black uppercase tracking-tight">100% शुद्धता की गारंटी</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- रेट लिस्ट -->
+    <section class="py-24 bg-black text-center px-4 border-t-8 border-yellow-400">
+        <h2 class="text-6xl md:text-9xl font-black mb-16 glow-text uppercase tracking-tighter">आज के रेट</h2>
+        
+        <!-- डिलीवरी नोट -->
+        <div class="note-red inline-flex flex-col md:flex-row items-center gap-6 text-white px-8 py-6 rounded-[2rem] font-black text-xl mb-20 shadow-2xl">
+            <span class="text-yellow-300 text-3xl uppercase tracking-tighter italic">विशेष नोट:</span>
+            <span class="uppercase tracking-widest text-lg md:text-2xl">कुछ भी मँगाओ, <span class="underline decoration-yellow-400">डिलीवरी फीस</span> अलग से लगेगी</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-6xl mx-auto text-left">
+            <!-- तिल्ली का तेल -->
+            <div class="bg-stone-900 border-4 border-yellow-400 p-10 rounded-[3rem] shadow-2xl transform scale-105">
+                <h3 class="text-3xl font-black mb-4 uppercase text-white">तिल्ली का तेल</h3>
+                <div class="text-7xl font-black text-yellow-400 mb-8 tracking-tighter">₹300</div>
+                <p class="text-stone-400 font-black uppercase tracking-widest mb-10 text-sm">प्रति किलोग्राम (1kg)</p>
+                <a href="https://wa.me/916376897891" class="block text-center bg-yellow-400 text-black py-4 rounded-2xl font-black text-xl uppercase shadow-xl hover:bg-white transition">आर्डर करें</a>
+            </div>
+
+            <!-- पिसाई -->
+            <div class="bg-stone-900 border-2 border-stone-800 p-10 rounded-[3rem] opacity-90">
+                <h3 class="text-3xl font-black mb-4 uppercase text-white">तिल पिसाई</h3>
+                <div class="text-7xl font-black text-white mb-8 tracking-tighter">₹150</div>
+                <p class="text-stone-400 font-bold uppercase tracking-widest text-sm mb-10">पिसाई का चार्ज</p>
+                <button class="w-full bg-stone-800 text-stone-500 py-4 rounded-2xl font-black text-xl uppercase border-b-4 border-black">बुकिंग</button>
+            </div>
+
+            <!-- आटा -->
+            <div class="bg-stone-900 border-2 border-stone-800 p-10 rounded-[3rem]">
+                <h3 class="text-3xl font-black mb-4 uppercase text-white leading-none">शुद्ध आटा</h3>
+                <div class="text-7xl font-black text-yellow-400 mb-8 tracking-tighter">₹30</div>
+                <p class="text-yellow-400 font-bold uppercase text-lg mb-10 italic">"चक्की का ताज़ा पिसा"</p>
+                <a href="https://wa.me/916376897891" class="block text-center bg-white text-black py-4 rounded-2xl font-black text-xl uppercase">मँगाएं</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- फुटर -->
+    <footer class="py-24 bg-black text-center border-t-8 border-red-600 px-4 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5 flex items-center justify-center text-[25vw] font-black select-none pointer-events-none">BIRAI</div>
+        
+        <div class="relative z-10">
+            <div class="flex justify-center items-center gap-4 mb-8">
+                <div class="bg-yellow-400 p-3 rounded-2xl text-black shadow-xl"><i data-lucide="droplet"></i></div>
+                <span class="text-5xl md:text-8xl font-black glow-text uppercase tracking-tighter">मुस्कान गाणा</span>
+            </div>
+            
+            <p class="text-stone-400 font-black text-xl uppercase tracking-[0.4em] mb-12">बिराई - राजस्थान</p>
+            
+            <div class="flex flex-col md:flex-row justify-center gap-8 text-lg font-black uppercase text-white">
+                <p><span class="text-yellow-400">मालिक:</span> चिरागदीन (9782428896)</p>
+                <p><span class="text-yellow-400">मैनेजर:</span> इदरीस (6376897891)</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        function orderViaWhatsApp(name, number, product) {
+            const msg = `नमस्ते ${name}, मैं मुस्कान गाणा बिराई से ${product} आर्डर करना चाहता हूँ। डिलीवरी चार्ज कितना लगेगा?`;
+            const url = `https://wa.me/91${number}?text=${encodeURIComponent(msg)}`;
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
+
